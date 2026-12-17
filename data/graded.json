@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:32:28.514Z",
+ "updated": "2026-12-17T13:42:53.918Z",
  "source": "eBay sold listings (median of recent sales) via PokemonPriceTracker",
  "currency": "USD",
  "minSales": 2,
@@ -24,7 +24,7 @@
     "sales": 40,
     "last": "2026-11-20T00:00:00.000Z"
    },
-   "checked": "2026-12-10T23:28:39.513Z"
+   "checked": "2026-12-17T13:42:53.917Z"
   }
  }
 }
