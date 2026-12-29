@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:12:10.410Z",
+ "updated": "2026-12-29T15:23:48.674Z",
  "source": "eBay sold listings (median of recent sales) via PokemonPriceTracker",
  "currency": "USD",
  "minSales": 2,
@@ -15,16 +15,16 @@
     "last": "2026-11-20T00:00:00.000Z"
    },
    "psa9": {
-    "usd": 132.37,
-    "sales": 46,
-    "last": "2026-11-26T00:00:00.000Z"
+    "usd": 134.73,
+    "sales": 48,
+    "last": "2026-12-26T00:00:00.000Z"
    },
    "psa10": {
     "usd": 735.64,
     "sales": 40,
     "last": "2026-11-20T00:00:00.000Z"
    },
-   "checked": "2026-12-23T14:16:37.578Z"
+   "checked": "2026-12-29T15:23:48.672Z"
   }
  }
 }
